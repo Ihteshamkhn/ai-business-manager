@@ -1,0 +1,10 @@
+{
+  "description": "Empower small-business owners with AI-driven insights for sales, inventory, and finance management, streamlining decision-making and enhancing profitability.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

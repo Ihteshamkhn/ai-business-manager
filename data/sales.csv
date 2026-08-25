@@ -1,0 +1,51 @@
+sale_id,date,customer_id,product_id,product_name,category,quantity,unit_price,total_amount,payment_method
+S001,2026-07-01,C001,P001,Cotton T-Shirt,Men Clothing,2,1800,3600,Cash
+S002,2026-07-01,C002,P004,Women's Lawn Suit,Women Clothing,1,4500,4500,Easypaisa
+S003,2026-07-02,C003,P002,Slim Fit Jeans,Men Clothing,1,4200,4200,Cash
+S004,2026-07-02,C004,P007,Women's Handbag,Accessories,1,3200,3200,JazzCash
+S005,2026-07-03,C005,P001,Cotton T-Shirt,Men Clothing,3,1800,5400,Bank Transfer
+S006,2026-07-03,C006,P005,Embroidered Kurti,Women Clothing,2,3800,7600,Cash
+S007,2026-07-04,C007,P003,Casual Polo Shirt,Men Clothing,2,2500,5000,Cash
+S008,2026-07-05,C008,P008,Leather Wallet,Accessories,2,1800,3600,Easypaisa
+S009,2026-07-06,C009,P004,Women's Lawn Suit,Women Clothing,2,4500,9000,Bank Transfer
+S010,2026-07-06,C010,P006,Chiffon Dupatta,Women Clothing,3,1600,4800,Cash
+S011,2026-07-07,C011,P001,Cotton T-Shirt,Men Clothing,4,1800,7200,Cash
+S012,2026-07-08,C012,P009,Running Shoes,Footwear,1,6500,6500,Bank Transfer
+S013,2026-07-08,C013,P002,Slim Fit Jeans,Men Clothing,2,4200,8400,Easypaisa
+S014,2026-07-09,C014,P005,Embroidered Kurti,Women Clothing,1,3800,3800,Cash
+S015,2026-07-10,C015,P010,Classic Scarf,Accessories,3,1200,3600,Cash
+S016,2026-07-10,C016,P003,Casual Polo Shirt,Men Clothing,1,2500,2500,JazzCash
+S017,2026-07-11,C017,P004,Women's Lawn Suit,Women Clothing,1,4500,4500,Cash
+S018,2026-07-12,C018,P001,Cotton T-Shirt,Men Clothing,5,1800,9000,Bank Transfer
+S019,2026-07-13,C019,P009,Running Shoes,Footwear,2,6500,13000,Cash
+S020,2026-07-14,C020,P007,Women's Handbag,Accessories,2,3200,6400,Easypaisa
+S021,2026-07-15,C021,P002,Slim Fit Jeans,Men Clothing,3,4200,12600,Cash
+S022,2026-07-16,C022,P005,Embroidered Kurti,Women Clothing,2,3800,7600,Bank Transfer
+S023,2026-07-17,C023,P001,Cotton T-Shirt,Men Clothing,3,1800,5400,Cash
+S024,2026-07-18,C024,P003,Casual Polo Shirt,Men Clothing,2,2500,5000,Easypaisa
+S025,2026-07-19,C025,P004,Women's Lawn Suit,Women Clothing,3,4500,13500,Bank Transfer
+S026,2026-07-20,C026,P008,Leather Wallet,Accessories,1,1800,1800,Cash
+S027,2026-07-21,C027,P009,Running Shoes,Footwear,2,6500,13000,Cash
+S028,2026-07-22,C028,P001,Cotton T-Shirt,Men Clothing,4,1800,7200,Easypaisa
+S029,2026-07-23,C029,P005,Embroidered Kurti,Women Clothing,3,3800,11400,Cash
+S030,2026-07-24,C030,P002,Slim Fit Jeans,Men Clothing,2,4200,8400,Bank Transfer
+S031,2026-07-25,C031,P007,Women's Handbag,Accessories,1,3200,3200,Cash
+S032,2026-07-26,C032,P004,Women's Lawn Suit,Women Clothing,2,4500,9000,Easypaisa
+S033,2026-07-27,C033,P001,Cotton T-Shirt,Men Clothing,6,1800,10800,Cash
+S034,2026-07-28,C034,P009,Running Shoes,Footwear,1,6500,6500,Bank Transfer
+S035,2026-07-29,C035,P003,Casual Polo Shirt,Men Clothing,3,2500,7500,Cash
+S036,2026-07-30,C036,P005,Embroidered Kurti,Women Clothing,2,3800,7600,Easypaisa
+S037,2026-08-01,C037,P001,Cotton T-Shirt,Men Clothing,5,1800,9000,Cash
+S038,2026-08-02,C038,P004,Women's Lawn Suit,Women Clothing,2,4500,9000,Bank Transfer
+S039,2026-08-03,C039,P002,Slim Fit Jeans,Men Clothing,1,4200,4200,Cash
+S040,2026-08-04,C040,P009,Running Shoes,Footwear,2,6500,13000,Easypaisa
+S041,2026-08-05,C041,P005,Embroidered Kurti,Women Clothing,3,3800,11400,Cash
+S042,2026-08-06,C042,P001,Cotton T-Shirt,Men Clothing,4,1800,7200,Bank Transfer
+S043,2026-08-07,C043,P007,Women's Handbag,Accessories,2,3200,6400,Cash
+S044,2026-08-08,C044,P004,Women's Lawn Suit,Women Clothing,3,4500,13500,Easypaisa
+S045,2026-08-09,C045,P002,Slim Fit Jeans,Men Clothing,2,4200,8400,Cash
+S046,2026-08-10,C046,P003,Casual Polo Shirt,Men Clothing,1,2500,2500,Bank Transfer
+S047,2026-08-11,C047,P001,Cotton T-Shirt,Men Clothing,5,1800,9000,Cash
+S048,2026-08-12,C048,P005,Embroidered Kurti,Women Clothing,2,3800,7600,Easypaisa
+S049,2026-08-13,C049,P009,Running Shoes,Footwear,3,6500,19500,Bank Transfer
+S050,2026-08-14,C050,P004,Women's Lawn Suit,Women Clothing,4,4500,18000,Cash

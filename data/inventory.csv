@@ -1,0 +1,11 @@
+product_id,product_name,category,supplier_id,cost_price,selling_price,current_stock,reorder_level,reorder_quantity
+P001,Cotton T-Shirt,Men Clothing,S001,1050,1800,18,20,40
+P002,Slim Fit Jeans,Men Clothing,S002,2600,4200,11,15,25
+P003,Casual Polo Shirt,Men Clothing,S001,1500,2500,24,12,25
+P004,Women's Lawn Suit,Women Clothing,S003,3000,4500,9,12,20
+P005,Embroidered Kurti,Women Clothing,S003,2400,3800,13,15,25
+P006,Chiffon Dupatta,Women Clothing,S004,900,1600,31,15,30
+P007,Women's Handbag,Accessories,S005,2100,3200,8,10,20
+P008,Leather Wallet,Accessories,S005,1100,1800,16,10,20
+P009,Running Shoes,Footwear,S006,4200,6500,6,10,15
+P010,Classic Scarf,Accessories,S004,700,1200,22,12,25

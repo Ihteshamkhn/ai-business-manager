@@ -1,0 +1,51 @@
+customer_id,name,gender,city,age,purchases,total_spent,last_purchase,payment_preference
+C001,Ali Raza,Male,Lahore,27,4,12600,2026-07-01,Cash
+C002,Ayesha Khan,Female,Lahore,24,6,28500,2026-07-01,Easypaisa
+C003,Hamza Malik,Male,Lahore,31,3,14200,2026-07-02,Cash
+C004,Sana Ahmed,Female,Lahore,26,5,19400,2026-07-02,JazzCash
+C005,Bilal Shah,Male,Sheikhupura,29,4,17200,2026-07-03,Bank Transfer
+C006,Mahnoor Ali,Female,Lahore,23,7,32100,2026-07-03,Cash
+C007,Usman Tariq,Male,Lahore,34,3,9800,2026-07-04,Cash
+C008,Hira Fatima,Female,Gujranwala,25,4,11600,2026-07-05,Easypaisa
+C009,Danish Iqbal,Male,Lahore,30,5,24800,2026-07-06,Bank Transfer
+C010,Maria Aslam,Female,Lahore,28,3,9200,2026-07-06,Cash
+C011,Saad Hussain,Male,Lahore,26,6,21400,2026-07-07,Cash
+C012,Laiba Noor,Female,Kasur,22,4,18900,2026-07-08,Bank Transfer
+C013,Ahmed Hassan,Male,Lahore,32,5,23100,2026-07-08,Easypaisa
+C014,Komal Zain,Female,Lahore,27,3,11400,2026-07-09,Cash
+C015,Arslan Javed,Male,Gujranwala,35,2,6800,2026-07-10,Cash
+C016,Mehak Saleem,Female,Lahore,24,5,16700,2026-07-10,JazzCash
+C017,Fahad Khan,Male,Lahore,29,4,15200,2026-07-11,Cash
+C018,Anum Sheikh,Female,Lahore,25,6,27400,2026-07-12,Bank Transfer
+C019,Shahzaib Ali,Male,Sheikhupura,28,5,31800,2026-07-13,Cash
+C020,Rabia Iftikhar,Female,Lahore,30,4,14600,2026-07-14,Easypaisa
+C021,Usama Farooq,Male,Lahore,33,5,22900,2026-07-15,Cash
+C022,Alina Rauf,Female,Lahore,26,6,25300,2026-07-16,Bank Transfer
+C023,Imran Akhtar,Male,Lahore,37,3,9700,2026-07-17,Cash
+C024,Eman Zahid,Female,Lahore,23,4,13200,2026-07-18,Easypaisa
+C025,Zainab Yousaf,Female,Lahore,29,7,35600,2026-07-19,Bank Transfer
+C026,Saif Ullah,Male,Lahore,31,3,8200,2026-07-20,Cash
+C027,Asad Mehmood,Male,Gujranwala,28,5,29100,2026-07-21,Cash
+C028,Noor Fatima,Female,Lahore,24,6,21900,2026-07-22,Easypaisa
+C029,Rehan Siddiqui,Male,Lahore,36,4,17400,2026-07-23,Cash
+C030,Iqra Bibi,Female,Lahore,27,5,22600,2026-07-24,Bank Transfer
+C031,Waqas Ahmed,Male,Kasur,30,3,11200,2026-07-25,Cash
+C032,Minal Khan,Female,Lahore,22,6,28400,2026-07-26,Easypaisa
+C033,Shayan Raza,Male,Lahore,25,5,19800,2026-07-27,Cash
+C034,Amna Tariq,Female,Lahore,29,4,17300,2026-07-28,Bank Transfer
+C035,Haroon Malik,Male,Lahore,39,3,12500,2026-07-29,Cash
+C036,Sehrish Ali,Female,Lahore,26,5,24100,2026-07-30,Easypaisa
+C037,Omer Farooq,Male,Lahore,30,6,26300,2026-08-01,Cash
+C038,Areeba Khan,Female,Lahore,24,5,21700,2026-08-02,Bank Transfer
+C039,Hassan Riaz,Male,Lahore,33,3,12100,2026-08-03,Cash
+C040,Sanam Javed,Female,Lahore,28,6,30200,2026-08-04,Easypaisa
+C041,Kamran Shah,Male,Lahore,35,4,18700,2026-08-05,Cash
+C042,Minahil Noor,Female,Lahore,23,5,21900,2026-08-06,Bank Transfer
+C043,Farhan Ali,Male,Lahore,29,4,16400,2026-08-07,Cash
+C044,Sidra Hassan,Female,Lahore,31,6,29300,2026-08-08,Easypaisa
+C045,Adnan Qureshi,Male,Lahore,38,5,24700,2026-08-09,Cash
+C046,Maria Khan,Female,Lahore,25,3,9400,2026-08-10,Bank Transfer
+C047,Usman Raza,Male,Lahore,27,6,26100,2026-08-11,Cash
+C048,Aiman Shah,Female,Lahore,24,5,20400,2026-08-12,Easypaisa
+C049,Salman Ahmed,Male,Lahore,32,7,38900,2026-08-13,Bank Transfer
+C050,Hafsa Malik,Female,Lahore,28,6,27600,2026-08-14,Cash

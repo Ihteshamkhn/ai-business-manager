@@ -1,0 +1,24 @@
+expense_id,date,category,description,amount,payment_method
+E001,2026-07-01,Rent,Shop monthly rent,45000,Bank Transfer
+E002,2026-07-02,Utilities,Electricity bill,8500,Bank Transfer
+E003,2026-07-03,Marketing,Facebook and Instagram ads,12000,Bank Transfer
+E004,2026-07-05,Transport,Local delivery and transport,4500,Cash
+E005,2026-07-08,Salaries,Staff salary advance,18000,Bank Transfer
+E006,2026-07-10,Packaging,Shopping bags and packaging,3200,Cash
+E007,2026-07-12,Utilities,Internet and mobile expenses,2800,Cash
+E008,2026-07-15,Maintenance,Shop AC maintenance,5500,Cash
+E009,2026-07-18,Marketing,Social media promotion,7500,Bank Transfer
+E010,2026-07-20,Transport,Supplier delivery charges,3800,Cash
+E011,2026-07-22,Salaries,Staff salary advance,12000,Bank Transfer
+E012,2026-07-25,Packaging,Boxes and shopping bags,2700,Cash
+E013,2026-07-28,Utilities,Electricity bill adjustment,6200,Bank Transfer
+E014,2026-08-01,Rent,Shop monthly rent,45000,Bank Transfer
+E015,2026-08-02,Utilities,Electricity bill,9800,Bank Transfer
+E016,2026-08-03,Marketing,Facebook and Instagram ads,18000,Bank Transfer
+E017,2026-08-04,Transport,Local delivery and transport,5200,Cash
+E018,2026-08-05,Salaries,Staff monthly salary,42000,Bank Transfer
+E019,2026-08-07,Packaging,Shopping bags and packaging,3500,Cash
+E020,2026-08-09,Maintenance,Shop lighting repair,4200,Cash
+E021,2026-08-11,Marketing,Influencer promotion,15000,Bank Transfer
+E022,2026-08-13,Transport,Supplier delivery charges,4600,Cash
+E023,2026-08-14,Utilities,Internet and mobile expenses,2800,Cash
